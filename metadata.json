@@ -1,0 +1,6 @@
+{
+  "name": "StartupCredits.fyi",
+  "description": "Real-time Startup Credits, Grants & Perks Directory, 7-Step Eligibility Engine, Live AI & Social Radar, and AI Agent Auto-Apply Generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
